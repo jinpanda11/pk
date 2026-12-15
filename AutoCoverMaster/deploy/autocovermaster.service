@@ -1,0 +1,17 @@
+[Unit]
+Description=AutoCoverMaster Web (FastAPI)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# ↓↓↓ 按实际环境修改 ↓↓↓
+User=youruser
+WorkingDirectory=/opt/AutoCoverMaster
+Environment=ACM_TOKEN=换成你的token
+ExecStart=/opt/AutoCoverMaster/.venv/bin/python -m web.server --host 127.0.0.1 --port 8000
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

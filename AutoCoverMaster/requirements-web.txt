@@ -1,0 +1,10 @@
+# 网页版（后端服务）依赖 —— 桌面版不需要
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+Pillow>=10.0.0
+yt-dlp>=2024.0.0
+fastapi>=0.110.0
+uvicorn>=0.27.0
+libtorrent>=2.0.0
+
+# PikPak CLI 不是 pip 包：官方二进制放到 app/pikpak_bin/pikpak.exe

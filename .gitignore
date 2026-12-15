@@ -1,0 +1,37 @@
+# 视频文件
+*.mp4
+*.mkv
+*.avi
+*.wmv
+*.mov
+*.flv
+*.webm
+*.m4v
+*.ts
+*.mts
+*.m2ts
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 构建产物
+build/
+
+# 日志
+*.log
+
+# aria2c 运行时下载的二进制
+aria2_bin/
+
+# PikPak CLI（41MB 官方二进制）
+pikpak_bin/
+
+# 运行时状态文件
+_jobid.txt
+_login_state.txt
+_todo_lines.txt
+
+# 打包产物（>100MB，GitHub 单文件限制）
+dist/

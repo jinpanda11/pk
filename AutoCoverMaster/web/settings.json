@@ -1,0 +1,18 @@
+{
+  "download_dir": "C:\\Users\\1\\AppData\\Local\\Temp\\perf_mn_rprw3",
+  "cover_dir": "",
+  "prefs": {
+    "dl_workers": "3",
+    "cover_mkv": false,
+    "dl_uncensored": true,
+    "dl_autocover": true,
+    "cover_workers": "3",
+    "cover_rename": false,
+    "cover_skip": true,
+    "dl_infer_res": true,
+    "dl_stall": "5",
+    "dl_engine": "pikpak",
+    "pikpak_dir": "av",
+    "dl_skip_existing": true
+  }
+}
